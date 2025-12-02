@@ -1,0 +1,7 @@
+name: "My Simple Site"
+output_dir: "docs"
+navbar:
+  title: "SimpleSite"
+  left:
+    - text: "Home"
+      href: index.html

@@ -1,0 +1,12 @@
+---
+title: "我的简单网站"
+output: html_document
+---
+
+# 欢迎来到我的简单网站
+
+这是一个最简单的 R Markdown 网站示例。
+
+**GitHub 仓库（示例，部署后替换为你的仓库）**: https://github.com/yourusername/repository-name
+
+**网站 URL（替换为你的用户名/仓库名）**: https://yourusername.github.io/repository-name
